@@ -1,0 +1,3 @@
+([('gerador_provas',
+   '/Users/augustoortolan/Documents/aulas/gerador_de_provas/dist/gerador_provas',
+   'EXECUTABLE')],)
